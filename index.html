@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MediCare Hospital - World-class healthcare services, expert doctors, 24/7 emergency care, and online appointment booking."
+    />
+    <title>MediCare Hospital | Premier Healthcare Services</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Custom Alert Modal -->
+    <div class="custom-alert" id="customAlert">
+      <div class="custom-alert-content">
+        <h3>
+          <i class="fas fa-info-circle"></i> <span id="alertTitle">Alert</span>
+        </h3>
+        <p id="alertMessage">This is a custom alert message.</p>
+        <button class="custom-alert-btn" onclick="closeCustomAlert()">
+          Got It!
+        </button>
+      </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+      <div class="top-bar">
+        <div class="container">
+          <div class="top-info">
+            <span
+              ><i class="fas fa-map-marker-alt"></i> 123 Health St, Medical
+              City, India</span
+            >
+            <span><i class="fas fa-phone"></i> +91 98765 43210</span>
+            <span><i class="fas fa-envelope"></i> info@medicare.com</span>
+          </div>
+          <div class="top-actions">
+            <a href="#appointment" class="btn btn-sm btn-primary"
+              >Book Appointment</a
+            >
+            <a href="#emergency" class="btn btn-sm btn-danger">Emergency</a>
+          </div>
+        </div>
+      </div>
+      <nav class="navbar">
+        <div class="container">
+          <a href="#home" class="logo">
+            <i class="fas fa-heartbeat"></i>
+            <span>MediCare Hospital</span>
+          </a>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#departments">Departments</a></li>
+            <li><a href="#doctors">Doctors</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#patient-portal">Patient Portal</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1><span id="typewriter-text"></span></h1>
+          <p>
+            World-class healthcare with compassionate care. 70,000+ happy
+            patients, 200+ experienced doctors, and 15+ years of excellence.
+          </p>
+          <div class="hero-buttons">
+            <a href="#appointment" class="btn btn-primary btn-lg"
+              >Book Appointment</a
+            >
+            <a href="#emergency" class="btn btn-outline btn-lg"
+              >Emergency Care</a
+            >
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <h3 class="counter" data-target="70000" data-suffix="+">0</h3>
+            <p>Happy Patients</p>
+          </div>
+          <div class="stat">
+            <h3 class="counter" data-target="200" data-suffix="+">0</h3>
+            <p>Expert Doctors</p>
+          </div>
+          <div class="stat">
+            <h3 class="counter" data-target="15" data-suffix="+">0</h3>
+            <p>Years Experience</p>
+          </div>
+          <div class="stat">
+            <h3 class="counter" data-target="24" data-suffix="/7">0</h3>
+            <p>Emergency Care</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>About MediCare Hospital</h2>
+            <p>
+              MediCare Hospital is a leading multi‑specialty healthcare
+              institution established in 2010, serving over 70,000 patients with
+              excellence in cardiology, neurology, orthopedics, pediatrics, and
+              more.
+            </p>
+            <p>
+              Our mission is to provide world‑class medical care with
+              compassion, advanced technology, and a patient‑centric approach.
+            </p>
+            <div class="features">
+              <div class="feature">
+                <i class="fas fa-award"></i>
+                <span>ISO Certified</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-clock"></i>
+                <span>24/7 Emergency</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-shield-alt"></i>
+                <span>Patient Safety</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Expert Doctors</span>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-primary">Contact Us</a>
+          </div>
+          <div class="about-image">
+            <div class="image-placeholder">
+              <i class="fas fa-hospital"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Emergency Banner -->
+    <section id="emergency" class="emergency">
+      <div class="container">
+        <div class="emergency-content">
+          <div class="emergency-text">
+            <h2>Emergency Care 24/7</h2>
+            <p>
+              Our emergency department is fully equipped with advanced life
+              support systems and staffed by experienced emergency physicians
+              and nurses.
+            </p>
+          </div>
+          <div class="emergency-contact">
+            <i class="fas fa-phone"></i>
+            <span>Call Now: +91 98765 43210</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departments" class="departments">
+      <div class="container">
+        <h2>Our Departments</h2>
+        <div class="departments-grid">
+          <div
+            class="dept-card"
+            onclick="showDepartmentAlert('Cardiology', 'Advanced heart care with angiography, bypass, pacemaker services, and management of heart attacks, heart failure, and arrhythmias.')"
+          >
+            <i class="fas fa-heart"></i>
+            <h3>Cardiology</h3>
+            <p>
+              Advanced heart care with angiography, bypass, and pacemaker
+              services.
+            </p>
+          </div>
+          <div
+            class="dept-card"
+            onclick="showDepartmentAlert('Neurology', 'Expert care for stroke, epilepsy, Parkinson’s, multiple sclerosis, headaches, and other neurological disorders with modern diagnostics.')"
+          >
+            <i class="fas fa-brain"></i>
+            <h3>Neurology</h3>
+            <p>
+              Expert care for stroke, epilepsy, Parkinson’s, and other
+              neurological disorders.
+            </p>
+          </div>
+          <div
+            class="dept-card"
+            onclick="showDepartmentAlert('Orthopedics', 'Joint replacement, spine surgery, trauma care, sports medicine, and fracture management with experienced orthopedic surgeons.')"
+          >
+            <i class="fas fa-bone"></i>
+            <h3>Orthopedics</h3>
+            <p>
+              Joint replacement, spine surgery, trauma care, and sports
+              medicine.
+            </p>
+          </div>
+          <div
+            class="dept-card"
+            onclick="showDepartmentAlert('Pediatrics', 'Comprehensive care for children from newborn to adolescence, including vaccinations, growth monitoring, and pediatric emergencies.')"
+          >
+            <i class="fas fa-child"></i>
+            <h3>Pediatrics</h3>
+            <p>Comprehensive care for children from newborn to adolescence.</p>
+          </div>
+          <div
+            class="dept-card"
+            onclick="showDepartmentAlert('Pulmonology', 'Respiratory care including asthma, COPD, tuberculosis, critical care, and management of chronic lung diseases.')"
+          >
+            <i class="fas fa-lungs"></i>
+            <h3>Pulmonology</h3>
+            <p>Respiratory care including asthma, COPD, and critical care.</p>
+          </div>
+          <div
+            class="dept-card"
+            onclick="showDepartmentAlert('Dentistry', 'Modern dental care with implants, orthodontics, root canal, cosmetic dentistry, and pediatric dental services.')"
+          >
+            <i class="fas fa-tooth"></i>
+            <h3>Dentistry</h3>
+            <p>
+              Modern dental care with implants, orthodontics, and cosmetic
+              dentistry.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <div class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+          <div
+            class="service-card"
+            onclick="showServiceAlert('Consultation', 'Expert OPD consultations with top specialists in all major departments. Book a slot and get personalized care from experienced doctors.')"
+          >
+            <i class="fas fa-stethoscope"></i>
+            <h3>Consultation</h3>
+            <p>Expert OPD consultations with top specialists.</p>
+          </div>
+          <div
+            class="service-card"
+            onclick="showServiceAlert('Inpatient Care', 'Comfortable private and semi-private rooms with 24/7 nursing care, attached washrooms, and modern facilities for a comfortable stay.')"
+          >
+            <i class="fas fa-procedures"></i>
+            <h3>Inpatient Care</h3>
+            <p>Comfortable private and semi‑private rooms with nursing care.</p>
+          </div>
+          <div
+            class="service-card"
+            onclick="showServiceAlert('Diagnostic Lab', 'Advanced pathology and imaging services including MRI, CT Scan, X-ray, Ultrasound, ECG, and full blood work with quick report delivery.')"
+          >
+            <i class="fas fa-flask"></i>
+            <h3>Diagnostic Lab</h3>
+            <p>
+              Advanced pathology and imaging services (MRI, CT, X‑ray,
+              Ultrasound).
+            </p>
+          </div>
+          <div
+            class="service-card"
+            onclick="showServiceAlert('Pharmacy', '24/7 hospital pharmacy with genuine medicines, emergency supply, and home delivery options for inpatients and outpatients.')"
+          >
+            <i class="fas fa-pills"></i>
+            <h3>Pharmacy</h3>
+            <p>24/7 hospital pharmacy with genuine medicines.</p>
+          </div>
+          <div
+            class="service-card"
+            onclick="showServiceAlert('Emergency', '24/7 emergency and trauma care with fully equipped ICU, ventilators, and ambulance services for critical cases.')"
+          >
+            <i class="fas fa-ambulance"></i>
+            <h3>Emergency</h3>
+            <p>24/7 emergency and trauma care with ambulance services.</p>
+          </div>
+          <div
+            class="service-card"
+            onclick="showServiceAlert('Surgeries', 'Advanced surgical procedures in all major specialties including laparoscopic, orthopedic, neuro, cardiac, and general surgeries with modern OTs.')"
+          >
+            <i class="fas fa-user-md"></i>
+            <h3>Surgeries</h3>
+            <p>Advanced surgical procedures in all major specialties.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="doctors">
+      <div class="container">
+        <h2>Our Expert Doctors</h2>
+        <div class="doctors-grid">
+          <div
+            class="doctor-card"
+            onclick="showDoctorAlert('Dr. Sarah Johnson', 'Senior Cardiologist', '12+ years', 'Heart surgeries, angiography, pacemaker, and heart failure management.')"
+          >
+            <div class="doctor-image">
+              <img src="doctor boy 1.png" alt="Dr. Sarah Johnson" />
+            </div>
+            <h3>Dr. Sarah Johnson</h3>
+            <p>Senior Cardiologist</p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <a href="#appointment" class="btn btn-sm btn-primary"
+              >Book Appointment</a
+            >
+          </div>
+          <div
+            class="doctor-card"
+            onclick="showDoctorAlert('Dr. Michael Chen', 'Neurologist', '10+ years', 'Stroke, epilepsy, Parkinson’s, and complex neurological disorders.')"
+          >
+            <div class="doctor-image">
+              <img src="doctor boy 2.png" alt="Dr. Michael Chen" />
+            </div>
+            <h3>Dr. Michael Chen</h3>
+            <p>Neurologist</p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+            </div>
+            <a href="#appointment" class="btn btn-sm btn-primary"
+              >Book Appointment</a
+            >
+          </div>
+          <div
+            class="doctor-card"
+            onclick="showDoctorAlert('Dr. Emily Davis', 'Pediatrician', '8+ years', 'Child health, vaccinations, growth monitoring, and pediatric emergencies.')"
+          >
+            <div class="doctor-image">
+              <img src="doctor boy 3.png" alt="Dr. Emily Davis" />
+            </div>
+            <h3>Dr. Emily Davis</h3>
+            <p>Pediatrician</p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <a href="#appointment" class="btn btn-sm btn-primary"
+              >Book Appointment</a
+            >
+          </div>
+          <div
+            class="doctor-card"
+            onclick="showDoctorAlert('Dr. Robert Sharma', 'Orthopedic Surgeon', '15+ years', 'Joint replacement, arthroscopy, sports injuries, and fracture management.')"
+          >
+            <div class="doctor-image">
+              <img src="doctor boy 4.png" alt="Dr. Robert Sharma" />
+            </div>
+            <h3>Dr. Robert Sharma</h3>
+            <p>Orthopedic Surgeon</p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+            <a href="#appointment" class="btn btn-sm btn-primary"
+              >Book Appointment</a
+            >
+          </div>
+          <div
+            class="doctor-card"
+            onclick="showDoctorAlert('Dr. Priya Patel', 'Dental Surgeon', '9+ years', 'Dental implants, cosmetic dentistry, root canal treatments, and orthodontics.')"
+          >
+            <div class="doctor-image">
+              <img src="doctor girl 1.png" alt="Dr. Priya Patel" />
+            </div>
+            <h3>Dr. Priya Patel</h3>
+            <p>Dental Surgeon</p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+            </div>
+            <a href="#appointment" class="btn btn-sm btn-primary"
+              >Book Appointment</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patient Portal Section -->
+    <section id="patient-portal" class="patient-portal">
+      <div class="container">
+        <h2>Patient Portal</h2>
+        <div class="portal-content">
+          <div class="portal-text">
+            <p>
+              Access your medical records, test reports, appointment history,
+              and prescriptions online anytime.
+            </p>
+            <div class="portal-features">
+              <div
+                class="feature"
+                onclick="showPortalFeatureAlert('Medical Records', 'Access your complete medical history, past diagnoses, treatments, and doctor notes anytime online.')"
+              >
+                <i class="fas fa-file-medical"></i>
+                <span>Medical Records</span>
+              </div>
+              <div
+                class="feature"
+                onclick="showPortalFeatureAlert('Test Reports', 'View and download your lab reports, MRI, CT, X-ray, Ultrasound, and other diagnostic reports securely.')"
+              >
+                <i class="fas fa-file-invoice"></i>
+                <span>Test Reports</span>
+              </div>
+              <div
+                class="feature"
+                onclick="showPortalFeatureAlert('Appointment History', 'See all your past appointments, doctors visited, and consultation details in one place.')"
+              >
+                <i class="fas fa-calendar-check"></i>
+                <span>Appointment History</span>
+              </div>
+              <div
+                class="feature"
+                onclick="showPortalFeatureAlert('Prescriptions', 'Download and share your current and past prescriptions with pharmacies or family members.')"
+              >
+                <i class="fas fa-prescription"></i>
+                <span>Prescriptions</span>
+              </div>
+            </div>
+            <a href="#login" id="portalLogin" class="btn btn-primary"
+              >Login to Portal</a
+            >
+          </div>
+          <div class="portal-image">
+            <div class="image-placeholder">
+              <i class="fas fa-tablet-alt"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointment" class="appointment">
+      <div class="container">
+        <h2>Book Your Appointment</h2>
+        <form class="appointment-form" id="appointmentForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" id="name" required />
+            </div>
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" id="phone" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email *</label>
+              <input type="email" id="email" required />
+            </div>
+            <div class="form-group">
+              <label>Date *</label>
+              <input type="date" id="date" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Department *</label>
+              <select id="department" required>
+                <option value="">Select Department</option>
+                <option value="cardiology">Cardiology</option>
+                <option value="neurology">Neurology</option>
+                <option value="orthopedics">Orthopedics</option>
+                <option value="pediatrics">Pediatrics</option>
+                <option value="pulmonology">Pulmonology</option>
+                <option value="dentistry">Dentistry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Doctor *</label>
+              <select id="doctor" required>
+                <option value="">Select Doctor</option>
+                <option value="dr-sarah">Dr. Sarah Johnson</option>
+                <option value="dr-michael">Dr. Michael Chen</option>
+                <option value="dr-emily">Dr. Emily Davis</option>
+                <option value="dr-robert">Dr. Robert Sharma</option>
+                <option value="dr-priya">Dr. Priya Patel</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Message (Optional)</label>
+            <textarea id="message" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg">
+            Book Appointment
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Payment Section -->
+    <section class="payment">
+      <div class="container">
+        <h2>Payment Methods</h2>
+        <div class="payment-methods">
+          <div
+            class="payment-card"
+            onclick="showPaymentAlert('Visa', 'Pay securely with your Visa card at our billing counter or through our online payment gateway.')"
+          >
+            <i class="fab fa-cc-visa"></i>
+            <span>Visa</span>
+          </div>
+          <div
+            class="payment-card"
+            onclick="showPaymentAlert('Mastercard', 'Mastercard payments are accepted for all hospital services including online bill payments.')"
+          >
+            <i class="fab fa-cc-mastercard"></i>
+            <span>Mastercard</span>
+          </div>
+          <div
+            class="payment-card"
+            onclick="showPaymentAlert('PayPal', 'Use PayPal for convenient and secure online payments from anywhere in the world.')"
+          >
+            <i class="fab fa-cc-paypal"></i>
+            <span>PayPal</span>
+          </div>
+          <div
+            class="payment-card"
+            onclick="showPaymentAlert('UPI', 'Use UPI apps like Google Pay, PhonePe, or Paytm for quick and cashless payments.')"
+          >
+            <i class="fas fa-mobile-alt"></i>
+            <span>UPI</span>
+          </div>
+          <div
+            class="payment-card"
+            onclick="showPaymentAlert('Cash / Card', 'Pay with cash or debit/credit cards at our billing counter with instant receipts.')"
+          >
+            <i class="fas fa-rupee-sign"></i>
+            <span>Cash / Card</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <div class="container">
+        <h2>What Our Patients Say</h2>
+        <div class="testimonial-slider">
+          <div class="testimonial active">
+            <p>
+              "Excellent care and professional staff. Dr. Sarah saved my life!
+              Highly recommended."
+            </p>
+            <h4>Rahul Sharma</h4>
+          </div>
+          <div class="testimonial">
+            <p>
+              "Best hospital in the city. Very clean, well organized, and the
+              doctors are very kind."
+            </p>
+            <h4>Priya Patel</h4>
+          </div>
+          <div class="testimonial">
+            <p>
+              "My child's treatment was perfect. The pediatrician is very
+              experienced and caring."
+            </p>
+            <h4>Amit Kumar</h4>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn prev">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <button class="slider-btn next">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Preview Section -->
+    <section class="blog-preview">
+      <div class="container">
+        <h2>Health Tips & News</h2>
+        <div class="blog-grid">
+          <div class="blog-card">
+            <div class="blog-image">
+              <i class="fas fa-heartbeat"></i>
+            </div>
+            <h3>Heart Health Tips</h3>
+            <p>
+              Simple lifestyle changes to keep your heart healthy and reduce the
+              risk of heart disease.
+            </p>
+            <a href="#blog" class="btn btn-sm btn-outline">Read More</a>
+          </div>
+          <div class="blog-card">
+            <div class="blog-image">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h3>Managing Stress</h3>
+            <p>
+              Effective techniques to manage stress and improve mental
+              well-being.
+            </p>
+            <a href="#blog" class="btn btn-sm btn-outline">Read More</a>
+          </div>
+          <div class="blog-card">
+            <div class="blog-image">
+              <i class="fas fa-child"></i>
+            </div>
+            <h3>Child Nutrition</h3>
+            <p>
+              Essential nutrition tips for healthy growth and development of
+              children.
+            </p>
+            <a href="#blog" class="btn btn-sm btn-outline">Read More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Address</h4>
+                <p>123 Health St, Medical City, India - 713207</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Phone</h4>
+                <p>+91 98765 43210</p>
+                <p>+91 98765 43211</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <p>info@medicare.com</p>
+                <p>support@medicare.com</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h4>Hours</h4>
+                <p>OPD: 9:00 AM – 8:00 PM</p>
+                <p>Emergency: 24/7</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form">
+            <form id="contactForm">
+              <div class="form-group">
+                <label>Name *</label>
+                <input type="text" required />
+              </div>
+              <div class="form-group">
+                <label>Email *</label>
+                <input type="email" required />
+              </div>
+              <div class="form-group">
+                <label>Phone</label>
+                <input type="tel" />
+              </div>
+              <div class="form-group">
+                <label>Subject</label>
+                <input type="text" />
+              </div>
+              <div class="form-group">
+                <label>Message *</label>
+                <textarea rows="4" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-col">
+            <div class="footer-logo">
+              <i class="fas fa-heartbeat"></i>
+              <span>MediCare Hospital</span>
+            </div>
+            <p>
+              Your trusted healthcare partner for over 15 years. Providing
+              world-class medical services with compassion and care.
+            </p>
+            <div class="footer-social">
+              <a
+                href="https://www.facebook.com/yourprofile"
+                target="_blank"
+                aria-label="Facebook"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/yourprofile"
+                target="_blank"
+                aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/company/medicare-hospital"
+                target="_blank"
+                aria-label="LinkedIn"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a
+                href="https://www.youtube.com/@yourchannel"
+                target="_blank"
+                aria-label="YouTube"
+                ><i class="fab fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#departments">Departments</a></li>
+              <li><a href="#doctors">Our Doctors</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#patient-portal">Patient Portal</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#departments">Cardiology</a></li>
+              <li><a href="#departments">Neurology</a></li>
+              <li><a href="#departments">Orthopedics</a></li>
+              <li><a href="#departments">Pediatrics</a></li>
+              <li><a href="#departments">Pulmonology</a></li>
+              <li><a href="#departments">Dentistry</a></li>
+              <li><a href="#emergency">Emergency Care</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Info</h4>
+            <ul class="footer-contact">
+              <li>
+                <i class="fas fa-map-marker-alt"></i>
+                <span>123 Health St, Medical City, India - 713207</span>
+              </li>
+              <li>
+                <i class="fas fa-phone"></i>
+                <span>+91 98765 43210</span>
+              </li>
+              <li>
+                <i class="fas fa-envelope"></i>
+                <span>info@medicare.com</span>
+              </li>
+              <li>
+                <i class="fas fa-clock"></i>
+                <span>OPD: 9:00 AM – 8:00 PM</span>
+              </li>
+              <li>
+                <i class="fas fa-ambulance"></i>
+                <span>Emergency: 24/7</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="footer-bottom-left">
+            <p>&copy; 2026 MediCare Hospital. All rights reserved.</p>
+          </div>
+          <div class="footer-bottom-right">
+            <a href="#" onclick="showPrivacyAlert()">Privacy Policy</a>
+            <a href="#" onclick="showTermsAlert()">Terms of Service</a>
+            <a href="#" onclick="showSitemapAlert()">Sitemap</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
